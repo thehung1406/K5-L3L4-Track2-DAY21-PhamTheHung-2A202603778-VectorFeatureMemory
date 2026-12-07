@@ -1,0 +1,4 @@
+ts,team,engine,build,params
+2026-12-07 16:52:29,2A202603778,pg-vchordrq,,probes=10
+2026-12-07 16:53:54,2A202603778,qd-int8,,ef=64
+2026-12-07 17:43:12,2A202603778,pg-vchordrq,,"probes=15,epsilon=1.2"
